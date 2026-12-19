@@ -1,15 +1,19 @@
-# Boost make.fun's newest posts on X
+# Boost X Daily, 19 December 2026 edition
 
-Entry for the make.fun bounty `boost-x-daily-20261219-2000`.
+This repository is the entry for `boost-x-daily-20261219-2000` on make.fun.
 
-`POSTS.json` names four quote posts from @mulan2009. Each one quotes a
-different recent @makefunai pool post, Git City, Scribbble, FootballGPT
-and AI Renamer, carries @makefunai and one play code, and each quoted
-post was liked from the same account before the quote went up.
+Four quote posts by @mulan2009 are listed in `POSTS.json`. They answer,
+newest first, the @makefunai posts about Git City, Scribbble,
+FootballGPT and AI Renamer. Each quoted post was liked from the same
+account before its quote was published, and each quote names
+@makefunai together with one of this bounty play codes.
 
-`main.ts` validates the list and copies `POSTS.json` to the output
-directory. Run it locally with:
+Running the entry copies the list into an output folder after checking
+its shape:
 
-    mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+    mkdir -p out
+    MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
-Node 22, standard library only, no network.
+It needs Node 22 and uses only the standard library. It makes no
+network calls and reads nothing outside the repository folder it is
+pointed at.
